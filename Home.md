@@ -1,5 +1,6 @@
 # Привет, я из Красноярска!
 
+## lab1
 https://kristinaisakdzhanova.github.io/ip/lab1/1.html
 
 ## lab2
